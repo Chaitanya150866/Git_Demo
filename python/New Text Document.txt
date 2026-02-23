@@ -1,0 +1,19 @@
+#borrow records
+
+n= int(input("enter the number of books :"))
+
+# input no of borrows for each book 
+
+borrow[]
+for i in range n
+count= int(input(f"enter no of borrows for book{i+1}"))
+borrow.append(count)
+
+# compute averege boroows 
+average=sum(borrow)/n
+
+
+print("averege :",average 
+
+
+
